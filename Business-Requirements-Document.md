@@ -3,7 +3,7 @@
 2D Overhead Zerg RPG
 
 ## Description:
-An over head 2D role-playing game where the character must use physical and magic spells to ward of enemies. As the player levels up the strength and number of enemies will appear. Some levels will have allies that either need help or help the player. Every so many levels the player will encounter boss type monster larger in size and strength than normal.
+An over head 2D role-playing game where the character must use physical attacks and magic spells to ward of enemies. As the player levels up the strength and number of enemies will appear. Some levels will have allies that either need help or help the player. Every so many levels the player will encounter boss type monster with in size and strength than normal.
 
 ## Required Features
 ### Movement
@@ -16,7 +16,17 @@ An over head 2D role-playing game where the character must use physical and magi
 * Mitigating factors will reduce the damage received by an attacker based on things like defense, armor etc,
 * Attacking and Healing will be done instantaneously or over time.
 * Attacking and Healing will be done to an individual target or multiple targets within an area of effect. 
+### Leveling Up
+* The character will increase in level after accumulating experience points surpassing the players max experience.
+* The player max experience will be based on the players level. example [PlayerLevel] * 120, a player 1 character would need 120 experience to attain level 2, a level 10 player would need to accumulate 1200 experience to attain level 13.
+* If the player character dies, he must start over at level 1.
+* The levels are limitless 
 ### Save State
-* The player will play the game until he dies,
+* The player will play the game until the player character dies,
 * If the player exits the game, the player can resume at the level he/she was, not the instance. example, the player may have attained level 5 and continued to play. any experience gained after level 5 will not be saved unless the player attains level 6.
-* If the player dies, he must start over at level 1.
+* The save state information should be located in a database.
+### Goal
+* The goal is to attain the highest level without dying
+* Persons will be able to see a list of top 100 players
+### Security
+* Players will need a way to save their information, Player Name, Highest Level, Encrypted Security Key and so on
