@@ -17,5 +17,5 @@ Damage
 * Attacking and Healing will be done to an individual target or multiple targets within an area of effect. 
 Save State
 * The player will play the game until he dies,
-* If the player exits the game, the player can resume at the level he/she was, not the instance.
- * ex, the player may have attained level 5,
+* If the player exits the game, the player can resume at the level he/she was, not the instance. example, the player may have attained level 5 and continued to play. any experience gained after level 5 will not be saved unless the player attains level 6.
+* If the player dies, he must start over at level 1.
