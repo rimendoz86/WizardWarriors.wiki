@@ -18,4 +18,4 @@ Damage
 Save State
 * The player will play the game until he dies,
 * If the player exits the game, the player can resume at the level he/she was, not the instance.
-** ex, the player may have attained level 5,
+ * ex, the player may have attained level 5,
