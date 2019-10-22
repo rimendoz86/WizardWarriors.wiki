@@ -1,5 +1,5 @@
 # Wizard Warriors
-## Type
+## Type of Game
 2D Overhead Zerg RPG
 
 ## Description:
