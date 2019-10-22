@@ -11,9 +11,14 @@ An over head 2D role-playing game where the character must use physical attacks 
 * Gage: Developer
 * Alex: Developer
 * Carlos: Developer
+
 ## Timeline
-* Demo: 10/21/19
-* Production: Dec '19
+* 10/21/19: Demo
+* 11/1/19: Add enemies, allies
+* 11/7/19: Game Unit Interaction (Attack/Heal)
+* 11/14/19: level progression
+* 11/21/19: Encrypt user info and save state => CRUD to DB
+* Dec '19: Production: 
 
 ## Required Features
 ### Movement
