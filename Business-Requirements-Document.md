@@ -18,7 +18,7 @@ An over head 2D role-playing game where the character must use physical attacks 
 * 11/1/19: Add enemies, allies
 * 11/7/19: Game Unit Interaction (Attack/Heal)
 * 11/14/19: level progression
-* 11/21/19: Encrypt user info and save state => CRUD to DB
+* 11/21/19: Encrypt user info and save state => CRUD to DB using AJAX 
 * Dec '19: Production: 
 
 ## Required Features
