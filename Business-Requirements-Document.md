@@ -3,7 +3,7 @@
 2D Overhead Zerg RPG
 
 ## Description:
-An over head 2D role-playing game where the character must use physical attacks and magic spells to ward of enemies. As the player levels up the strength and number of enemies will appear. Some levels will have allies that either need help or help the player. Every so many levels the player will encounter boss type monster with in size and strength than normal.
+An over head 2D role-playing game where the character must use physical attacks and magic spells to ward of enemies and help allies to save humanity. As the player levels up the strength and number of enemies will appear. Some levels will have allies that either need help or help the player. Every so many levels the player will encounter boss type monster with in size and strength than normal.
 
 ## Timeline
 * Demo: 10/21/19
@@ -12,7 +12,7 @@ An over head 2D role-playing game where the character must use physical attacks 
 ## Required Features
 ### Movement
 * Move a character with the WASD and UDRL keys in a map.
-* Aim magic spells with mouse, the player sprite should look at the mouse.
+* Aim magic spells with mouse, the player sprite should look at the mouse when a target is not selected and then look at a target when one is selected.
 ### Damage
 * Cast spells to attack enemies and heal self/allies
 * Damage spells will reduce the enemies health based on attack factors and mitigating factors.
