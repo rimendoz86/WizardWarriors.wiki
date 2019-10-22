@@ -5,6 +5,10 @@
 ## Description:
 An over head 2D role-playing game where the character must use physical attacks and magic spells to ward of enemies. As the player levels up the strength and number of enemies will appear. Some levels will have allies that either need help or help the player. Every so many levels the player will encounter boss type monster with in size and strength than normal.
 
+## Timeline
+* Demo: 10/21/19
+* Production: Dec '19
+
 ## Required Features
 ### Movement
 * Move a character with the WASD and UDRL keys in a map.
