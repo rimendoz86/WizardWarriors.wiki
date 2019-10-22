@@ -7,11 +7,11 @@ An over head 2D role-playing game where the character must use physical attacks 
 
 ## Team
 * SDLC: Agile
-** Ricardo Mendoza: Project Lead and Sr. Developer
-** Johnny: Developer
-** Gage: Developer
-** Alex: Developer
-** Carlos: Developer
+* Ricardo Mendoza: Project Lead and Sr. Developer
+* Johnny: Developer
+* Gage: Developer
+* Alex: Developer
+* Carlos: Developer
 
 ## Timeline
 * 10/21/19: Demo
