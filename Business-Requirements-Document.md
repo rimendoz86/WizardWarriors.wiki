@@ -14,6 +14,7 @@ An over head 2D role-playing game where the character must use physical attacks 
 
 ## Timeline
 * 10/21/19: Demo
+* 10/28/19: Game Unit spawn methods,
 * 11/1/19: Add enemies, allies
 * 11/7/19: Game Unit Interaction (Attack/Heal)
 * 11/14/19: level progression
