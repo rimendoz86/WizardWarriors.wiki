@@ -14,7 +14,7 @@ An over head 2D role-playing game where the character must use physical attacks 
 
 ## Project Tools
 * SDLC: Agile w/ Kanban
-* SVN: GitHub https://github.com/rimendoz86/WizardWarriors
+* SVN: Git @ GitHub https://github.com/rimendoz86/WizardWarriors
 
 ## Timeline
 * 10/21/19: Demo
