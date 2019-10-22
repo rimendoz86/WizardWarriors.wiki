@@ -3,7 +3,7 @@
 2D Overhead Zerg RPG
 
 ## Description:
-An over head 2D role-playing game where the character must use physical attacks and magic spells to ward of enemies and help allies to save humanity. As the player levels up the strength and number of enemies will appear. Some levels will have allies that either need help or help the player. Every so many levels the player will encounter boss type monster with in size and strength than normal.
+An over head 2D role-playing game where the character must use physical attacks and magic spells to ward of enemies and help allies to save humanity. As the player levels up the strength and number of enemies will increase. Some levels will have allies that either need help or help the player. Every so many levels the player will encounter boss type monster with in size and strength than normal.
 
 ## Team
 * Ricardo Mendoza: Project Lead and Sr. Developer
