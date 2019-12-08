@@ -1,7 +1,7 @@
 ## Project: Game
 
 ### App/Project Requirements 
-     See Business Requirement Wiki page
+See Business Requirement Wiki page
 
 ### Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
 
