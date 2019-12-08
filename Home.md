@@ -1,14 +1,13 @@
-Project: Game
-App/Project Requirements 
+## Project: Game
+
+### App/Project Requirements 
      See Business Requirement Wiki page
 
-  Write-up/Documentation to include the following
+### Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
 
-     Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
+### Folder/Files Layout
 
-     Folder/Files Layout
-
-     ### Describe Where and How in-code were the follow concepts used,
+### Describe Where and How in-code were the follow concepts used,
 1. MVC - How you delineated your objects
 The Javascript project is Broken into an MVC Pattern Each singleton is it's own file for each the homepage and the game screen, the models are shared in the models.js
 PHP is a Object Factory Using Repository Pattern, APIBase and Connection are the factories and the models are based on the controller and a shared models are in a Models.php file.
