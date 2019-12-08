@@ -1,12 +1,7 @@
-Projects Due
-     1 Group - Game
-     2 Individual - Survey/Shopping Cart
-
-2 Projects to present Monday June 3, 2019  @ 11am to 1:30pm
-     Group and 1 Individual Project of your choice.
-
+Project: Game
 App/Project Requirements 
-     
+     See Business Requirement Wiki page
+
   Write-up/Documentation to include the following
 
      Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
