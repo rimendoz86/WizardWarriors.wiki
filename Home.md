@@ -115,7 +115,6 @@ https://github.com/rimendoz86/WizardWarriors
     +---Controllers
     |       GameStats.php
     |       Login.php
-    |       Score.php
     |       User.php
     |       
     \---Data
