@@ -7,7 +7,197 @@ See Business Requirement Wiki page
 https://github.com/rimendoz86/WizardWarriors
 
 ### Folder/Files Layout
-
+```
+|   filetree.txt
+|   index.html
+|   ProjectReportOuts.txt
+|   styles.css
+|   
++---.gitignore
+|       .gitignore
+|       
++---assets
+|       wizard.jpg
+|       
++---Database
+|   +---00-Database
+|   |       Database.sql
+|   |       Security.sql
+|   |       
+|   +---01-Tables
+|   |       entity_gamestats.sql
+|   |       Entity_Saves.sql
+|   |       Entity_User.sql
+|   |       
+|   \---02-SavedQueries
+|           Entity_Users_Insert.sql
+|           
++---Game
+|   |   index.html
+|   |   jsconfig.json
+|   |   
+|   +---assets
+|   |       background.jpg
+|   |       gameBackground.jpg
+|   |       
+|   +---scripts
+|   |       Binding.js
+|   |       Controller.js
+|   |       Game.js
+|   |       Model.js
+|   |       View.js
+|   |       
+|   \---styles
+|           style.css
+|           
++---Research
+|   +---Classes
+|   |       Ally.cpp
+|   |       Mob.cpp
+|   |       Npc.cpp
+|   |       Player.cpp
+|   |       StoryCharacter.cpp
+|   |       Vitals.cpp
+|   |       
+|   +---KeyBinding
+|   |   |   index.html
+|   |   |   
+|   |   +---scripts
+|   |   |   |   Bindings.js
+|   |   |   |   Controller.js
+|   |   |   |   Init.js
+|   |   |   |   Model.js
+|   |   |   |   View.js
+|   |   |   |   
+|   |   |   \---Models
+|   |   |           DomInfo.Model.js
+|   |   |           KeyBind.Model.js
+|   |   |           Player.Model.js
+|   |   |           
+|   |   \---style
+|   |           style.css
+|   |           
+|   +---MouseTracking
+|   |       index.htm
+|   |       
+|   +---SampleCPPProject
+|   |   |   .dep.inc
+|   |   |   .gitignore
+|   |   |   main.cpp
+|   |   |   Makefile
+|   |   |   
+|   |   \---nbproject
+|   |       |   configurations.xml
+|   |       |   Makefile-Debug.mk
+|   |       |   Makefile-impl.mk
+|   |       |   Makefile-Release.mk
+|   |       |   Makefile-variables.mk
+|   |       |   Package-Debug.bash
+|   |       |   Package-Release.bash
+|   |       |   project.xml
+|   |       |   
+|   |       \---private
+|   |               configurations.xml
+|   |               cpp_standard_headers_indexer.cpp
+|   |               c_standard_headers_indexer.c
+|   |               launcher.properties
+|   |               Makefile-variables.mk
+|   |               private.xml
+|   |               
+|   \---TicTacToe
+|       |   index.html
+|       |   
+|       +---assets
+|       |       010_x-512.png
+|       |       circle-512.png
+|       |       
+|       +---scripts
+|       |   |   Bindings.js
+|       |   |   Controller.js
+|       |   |   Game.js
+|       |   |   Model.js
+|       |   |   View.js
+|       |   |   
+|       |   \---Models
+|       |           DomInfo.Model.js
+|       |           KeyBind.Model.js
+|       |           Tic.Model.js
+|       |           
+|       \---style
+|               style.css
+|               
++---scripts
+|       Binding.js
+|       Controller.js
+|       Model.js
+|       Models.js
+|       View.js
+|       
++---WizardWarriorsC++
+|   |   .dep.inc
+|   |   Character.cpp
+|   |   Character.h
+|   |   Enemy.cpp
+|   |   Enemy.h
+|   |   main.cpp
+|   |   Makefile
+|   |   Player.cpp
+|   |   Player.h
+|   |   Weapon.cpp
+|   |   Weapon.h
+|   |   
+|   +---build
+|   |   \---Debug
+|   |       \---GNU-MacOSX
+|   |               Character.o
+|   |               Character.o.d
+|   |               Enemy.o
+|   |               Enemy.o.d
+|   |               main.o
+|   |               main.o.d
+|   |               Player.o
+|   |               Player.o.d
+|   |               Weapon.o
+|   |               Weapon.o.d
+|   |               
+|   +---dist
+|   |   \---Debug
+|   |       \---GNU-MacOSX
+|   |               wizardwarriorsc__
+|   |               
+|   \---nbproject
+|       |   configurations.xml
+|       |   Makefile-Debug.mk
+|       |   Makefile-impl.mk
+|       |   Makefile-Release.mk
+|       |   Makefile-variables.mk
+|       |   Package-Debug.bash
+|       |   Package-Release.bash
+|       |   project.xml
+|       |   
+|       \---private
+|               configurations.xml
+|               cpp_standard_headers_indexer.cpp
+|               c_standard_headers_indexer.c
+|               launcher.properties
+|               Makefile-variables.mk
+|               private.xml
+|               
+\---_API
+    |   APIBase.php
+    |   Model.php
+    |   Models.php
+    |   
+    +---Controllers
+    |       GameStats.php
+    |       Login.php
+    |       Score.php
+    |       User.php
+    |       
+    \---Data
+            Connection.php
+            Repository.php
+```
 ### Describe Where and How in-code were the follow concepts used,
 1. MVC - How you delineated your objects
 The Javascript project is Broken into an MVC Pattern Each singleton is it's own file for each the homepage and the game screen, the models are shared in the models.js
