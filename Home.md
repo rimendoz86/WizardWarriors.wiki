@@ -6,7 +6,7 @@ See Business Requirement Wiki page
 ## Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
 GitHub: https://github.com/rimendoz86/WizardWarriors
 
-Game deployed to: http://wizardwarriors.recks.pw/
+Game deployed to: http://WizardWarriors.recks.pw/
 
 ## Folder/Files Layout
 ```
