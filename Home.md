@@ -70,25 +70,6 @@ https://github.com/rimendoz86/WizardWarriors
 |   |   Weapon.cpp
 |   |   Weapon.h
 |   |   
-|   +---build
-|   |   \---Debug
-|   |       \---GNU-MacOSX
-|   |               Character.o
-|   |               Character.o.d
-|   |               Enemy.o
-|   |               Enemy.o.d
-|   |               main.o
-|   |               main.o.d
-|   |               Player.o
-|   |               Player.o.d
-|   |               Weapon.o
-|   |               Weapon.o.d
-|   |               
-|   +---dist
-|   |   \---Debug
-|   |       \---GNU-MacOSX
-|   |               wizardwarriorsc__
-|   |               
 |   \---nbproject
 |       |   configurations.xml
 |       |   Makefile-Debug.mk
